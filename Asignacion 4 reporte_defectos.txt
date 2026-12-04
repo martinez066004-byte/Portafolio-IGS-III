@@ -1,0 +1,121 @@
+Estudiante : Jonathán Martínez 4-824-2482
+
+
+===== REPORTE DE DEFECTO =====
+N°: 1
+Tipo (Error/Defecto/Falla):Defecto 
+Módulo afectado: Estudiantes
+Descripción clara: En la inscripción de un estudiante se puede colocar letras como cedula sin ninguna restricción
+Pasos para reproducir: 
+1. Ingresar a el panel de estudiante
+2. ingresar letras en la sección de cedula
+3. darle a guardar la información
+Resultado esperado: Error datos no compatibles, ingrese números   
+Resultado actual: Se guardo aunque tiene información errónea
+Tipo de prueba que lo detectaría: Unitaria
+----------------------------------------
+N°: 2
+Tipo (Error/Defecto/Falla):Error
+Módulo afectado: Materias
+Descripción clara: No hay un limite en la cantidad de materias a colocar
+Pasos para reproducir: 
+1. Ingresar a el panel de materias
+2. seleccione las materias
+Resultado esperado: A pasado el limite de créditos permitidos   
+Resultado actual: se acepta poner todas las materias
+Tipo de prueba que lo detectaría: Unitaria
+----------------------------------------
+N°: 3
+Tipo (Error/Defecto/Falla):Falla 
+Módulo afectado: Materias
+Descripción clara: No hay un botón para retroceder
+Pasos para reproducir: 
+1. Ingresar a el panel de materias
+2. seleccione las materias
+Resultado esperado: Un botón para retroceder en caso de cometer un error
+Resultado actual: no es posible eliminar una opción seleccionada
+Tipo de prueba que lo detectaría: unitario no Funcional
+----------------------------------------
+N°: 4
+Tipo (Error/Defecto/Falla):Falla
+Módulo afectado: Ejecutar matrícula
+Descripción clara: En la sección de ejecutar matrícula no requiere de la cedula de un estudiante  para matricular
+Pasos para reproducir: 
+1. Ingresar a el panel de ejecutar matrícula
+2. colocar la cedula del estudiante
+3. dejar en blanco
+Resultado esperado: Un mensaje de error al tratar de guardar sin colocar información
+Resultado actual: Se guarda la matricula 
+Tipo de prueba que lo detectaría: Integración funcional
+----------------------------------------
+N°: 5
+Tipo (Error/Defecto/Falla):Defecto
+Módulo afectado: Pagos
+Descripción clara: En la sección de pagos se permite ingresar datos negativos
+Pasos para reproducir: 
+1. Ingresar a el panel de pagos
+2. colocar la cedula del estudiante
+3. colocar números negativos
+Resultado esperado: Un mensaje de error al tratar de ingresar números negativos y eliminar la acción
+Resultado actual: Se guarda el pago
+Tipo de prueba que lo detectaría: unitario No funcional
+----------------------------------------
+N°: 6
+Tipo (Error/Defecto/Falla):Defecto
+Módulo afectado: Pagos
+Descripción clara: En la sección de pagos se permite ingresar datos en blanco en el área de cedula 
+Pasos para reproducir: 
+1. Ingresar a el panel de pagos
+2. colocar la cedula del estudiante
+3. dejar en blanco
+Resultado esperado: Un mensaje de error al tratar de guardar el pago y eliminar la acción
+Resultado actual: Se guarda el pago
+Tipo de prueba que lo detectaría: unitario No funcional
+----------------------------------------
+N°: 7
+Tipo (Error/Defecto/Falla):Defecto
+Módulo afectado: Estudiantes
+Descripción clara: En la sección de estudiantes se permite ingresar datos en blanco en todos los campos
+Pasos para reproducir: 
+1. Ingresar a el panel de estudiantes
+2. colocar la cedula del estudiante
+3. dejar en blanco
+Resultado esperado: Un mensaje de error al tratar de guardar al estudiante y eliminar la acción
+Resultado actual: Se guarda el estudiante
+Tipo de prueba que lo detectaría: sistema No funcional
+----------------------------------------
+N°: 8
+Tipo (Error/Defecto/Falla):Defecto
+Módulo afectado: Inicio de sesión 
+Descripción clara: En la sección de ingreso de datos para iniciar sesión no se requiere poner contraseña para ingresar
+Pasos para reproducir: 
+1. Ingresar a el panel de inicio de sesión 
+2. colocar la contraseña
+3. dejar en blanco
+Resultado esperado: Un mensaje de error al tratar de ingresar con la contraseña en blanco
+Resultado actual: Se ingresa sin problemas
+Tipo de prueba que lo detectaría: sistema No funcional
+----------------------------------------
+N°: 9
+Tipo (Error/Defecto/Falla):Falla
+Módulo afectado: Pagos 
+Descripción clara: En la sección de pagos no se efectua el pago a un estudiante ya ingresado
+Pasos para reproducir: 
+1. Ingresar a el panel de pagos
+2. colocar la cedula
+3. guardar el pago
+Resultado esperado: El estudiante saldrá con el saldo pagado
+Resultado actual: no se observan cambios al guardar el pago
+Tipo de prueba que lo detectaría: integración funcional
+----------------------------------------
+N°: 10
+Tipo (Error/Defecto/Falla):Error
+Módulo afectado: Inicio de sesión 
+Descripción clara: En la sección de inicio se sesión no se puede ingresar un nuevo usuario por lo que no tiene interfaz de registrarse
+Pasos para reproducir: 
+1. Ingresar a el panel de inicio se sesión 
+2. tratar de registrarse
+Resultado esperado: El administrador usara el botón de registrar usuario
+Resultado actual: no se encuentra un botón para registrarse 
+Tipo de prueba que lo detectaría: sistema funcional
+
